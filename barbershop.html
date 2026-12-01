@@ -1,0 +1,236 @@
+<title>Kingsway Barber Co.</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Classic cuts, skin fades and hot towel shaves in Bed-Stuy, Brooklyn. Book online in 30 seconds. Walk-ins welcome.">
+<meta property="og:title" content="Kingsway Barber Co. | Brooklyn Barbershop">
+<meta property="og:description" content="Fades, beard trims and hot towel shaves on Nostrand Ave. Book online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c8102e'/%3E%3Cpath d='M8 0l16 32M20 0l16 32M-4 0l16 32' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarberShop","name":"Kingsway Barber Co.","telephone":"+1-718-555-0187","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"512 Nostrand Ave","addressLocality":"Brooklyn","addressRegion":"NY","postalCode":"11216","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":40.6827,"longitude":-73.9504},"openingHours":["Tu-Fr 10:00-20:00","Sa 09:00-18:00","Su 10:00-16:00"]}</script>
+<style>
+/* VOICE occasion: neighbourhood barbershop, bold and friendly
+   IDEA the shop's painted window sign and the spinning barber pole outside
+   PICTURE large animated barber pole with a chrome cap, beside a vintage chair silhouette
+   COLOUR near-black #141414 hero, white, pole red #c8102e, pole blue #1f3f99
+   TYPE Alfa Slab One display + Work Sans text
+   LAYOUT laptop: sign-style title left, pole and chair right; phone: title, pole strip, booking */
+:root{color-scheme:light;--bg:#fff;--ink:#141414;--mute:#555;--red:#c8102e;--red-d:#8e0a20;--blue:#1f3f99;--paper:#f4f4f2;--line:#e2e2de}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+@media(min-width:760px){body{padding-bottom:0}}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(42px,6vw,76px)}
+h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:20px}
+h3{font-size:21px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+header.band{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;padding-block:12px}
+header .wrap{display:flex;align-items:center;gap:18px}
+.logo{font-family:"Alfa Slab One";font-size:21px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:30px;border-radius:7px;background:repeating-linear-gradient(135deg,var(--red) 0 6px,#fff 6px 10px,var(--blue) 10px 16px,#fff 16px 20px)}
+nav{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:#ff8a9b}
+.hphone{font-weight:700;white-space:nowrap;text-decoration:none}
+@media(max-width:860px){nav{display:none}.hphone{margin-left:auto}}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;gap:8px;border:0;border-radius:6px;font:700 17px "Work Sans",sans-serif;cursor:pointer;text-decoration:none;transition:transform .12s,background .2s,color .2s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.95)}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible{outline:3px solid #ffb3c0;outline-offset:2px}
+.b1{background:var(--red);color:#fff}
+.b1:hover{background:#e0163a}
+.b2{background:transparent;color:inherit;border:2px solid currentColor}
+.b2:hover{background:#fff;color:var(--ink)}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+.rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);transform:scale(0);animation:rip .6s ease-out;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+.hero{background:linear-gradient(90deg,rgba(14,14,14,.94) 0%,rgba(14,14,14,.78) 45%,rgba(14,14,14,.25) 100%),url(img/barber-hero.jpg) center/cover var(--ink);color:#fff;overflow:hidden;min-height:min(78svh,720px);display:flex;align-items:center}
+.hero>.wrap{width:100%}
+@media(max-width:700px){.hero{background:linear-gradient(180deg,rgba(14,14,14,.55),rgba(14,14,14,.92) 55%),url(img/barber-hero.jpg) 30% center/cover var(--ink)}}
+.hero .wrap{display:grid;gap:32px;align-items:center}
+.hero .wrap>div{max-width:640px}
+.est{font-weight:600;color:#ff8a9b;margin-bottom:16px;font-size:16px}
+.lede{font-size:19px;opacity:.85;max-width:32em;margin:20px 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.walk{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;opacity:.9}
+.walk b{background:#fff;color:var(--ink);border-radius:4px;padding:2px 8px}
+.art{position:relative;height:clamp(280px,40vw,460px)}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.spin{animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:translateY(-64px)}}
+.trust{background:var(--red);color:#fff;padding-block:18px}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px 24px;font-weight:600}
+.trust b{font-family:"Alfa Slab One";font-weight:400;font-size:24px;display:block}
+.menu{display:grid;gap:0 48px}
+@media(min-width:800px){.menu{grid-template-columns:1fr 1fr}}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:2px dotted #cfcfc9}
+.item h3{font-size:19px}
+.item b{font-family:"Alfa Slab One";font-weight:400;font-size:21px;color:var(--red)}
+.item p{grid-column:1/-1;color:var(--mute);font-size:15px;margin:0}
+.book{background:var(--paper)}
+.bk{display:grid;gap:24px}
+@media(min-width:900px){.bk{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start}}
+.step{margin-bottom:22px}
+.step h3{font-size:18px;margin-bottom:10px;font-family:"Work Sans";font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:46px;padding:8px 16px;border:2px solid var(--line);background:#fff;border-radius:6px;font:600 15px "Work Sans";cursor:pointer;color:var(--ink);transition:transform .12s,border-color .2s,background .2s}
+.opt:hover{border-color:var(--ink)}
+.opt:active{transform:scale(.93)}
+.opt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt.full{text-decoration:line-through;opacity:.4;pointer-events:none}
+.barb{display:flex;align-items:center;gap:10px;text-align:left}
+.av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.ticket{position:sticky;top:80px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:22px;box-shadow:8px 8px 0 var(--red)}
+.ticket dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:14px 0 18px}
+.ticket dt{color:var(--mute);font-size:15px}.ticket dd{margin:0;font-weight:600;text-align:right}
+.ticket .tot{border-top:2px dashed var(--line);padding-top:12px;display:flex;justify-content:space-between;font-weight:700;margin-bottom:14px}
+.ticket .tot span:last-child{font-family:"Alfa Slab One";font-weight:400;font-size:26px;color:var(--red)}
+.ticket input{width:100%;font:16px "Work Sans";padding:12px;border:2px solid var(--line);border-radius:6px;margin-bottom:10px}
+.done{text-align:center;animation:pop .45s}
+.done svg{width:64px;height:64px}
+@keyframes pop{0%{transform:scale(.8);opacity:0}60%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
+.flash{animation:fl .4s}
+@keyframes fl{50%{background:#ffe3e8}}
+.crew{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr))}
+.card{border:2px solid var(--ink);border-radius:10px;padding:20px;transition:transform .2s}
+.card:hover{transform:rotate(-1deg) translateY(-4px)}
+.card .av{width:64px;height:64px;font-size:24px;margin-bottom:12px;font-family:"Alfa Slab One"}
+.card p{color:var(--mute);font-size:15px}
+.revs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr))}
+.q{margin:0;background:var(--ink);color:#fff;border-radius:10px;padding:22px}
+.q .s{color:#ffcd3c;letter-spacing:2px}
+.q footer{font-weight:600;font-size:15px;opacity:.8;margin-top:8px}
+.two{display:grid;gap:32px}
+@media(min-width:860px){.two{grid-template-columns:1fr 1fr}}
+table{border-collapse:collapse;width:100%}
+td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.foot{background:var(--ink);color:#bdbdbd;font-size:15px}
+.foot .wrap{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(14em,1fr))}
+.foot b{color:#fff}
+.demo{font-size:13px;opacity:.7;margin-top:20px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px max(12px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink)}
+.bar .btn{min-height:50px;padding:0 8px;font-size:16px}
+.bar .b2{color:#fff}
+@media(min-width:760px){.bar{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ic{width:19px;height:19px;flex:none}
+.ph{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#ddd}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.04)}
+.ph figcaption{position:absolute;left:12px;bottom:12px;right:12px;background:rgba(255,255,255,.94);color:#111;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600;line-height:1.3}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal .ph{aspect-ratio:4/5}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.credit{font-size:13px;opacity:.65;margin-top:6px}
+.gal .ph{border-radius:8px}
+.gal figcaption{background:var(--ink);color:#fff;border-radius:4px}
+.card .av{overflow:hidden}
+.logo{white-space:nowrap}
+.walk b{white-space:nowrap}
+@media(max-width:600px){.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.trust b{font-size:21px;white-space:nowrap}.ctas .btn{flex:1 1 100%}.logo{font-size:18px}}
+</style>
+
+<header class="band"><div class="wrap">
+  <a class="logo" href="#top"><i></i>Kingsway</a>
+  <nav><a href="#menu">Prices</a><a href="#book">Book</a><a href="#crew">Barbers</a><a href="#visit">Visit</a></nav>
+  <a class="hphone" href="tel:+17185550187">(718) 555-0187</a>
+</div></header>
+
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <div class="est">Nostrand Ave, Bed-Stuy · since 2012</div>
+    <h1>Sharp fades. Hot towels. No waiting around.</h1>
+    <p class="lede">Four barbers, six chairs, and a booking system that actually keeps time. Pick your barber, pick your slot, walk in and sit down.</p>
+    <div class="ctas"><a class="btn b1" href="#book">Book a cut</a><a class="btn b2" href="tel:+17185550187"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>Call (718) 555-0187</a></div>
+    <div class="walk"><b>Walk-ins</b> welcome. Current wait: about 15 min</div>
+  </div>
+</div></section>
+
+<section class="trust"><div class="wrap band" style="padding-block:0">
+  <div><b>4.9 ★</b>540+ Google reviews</div>
+  <div><b>14 years</b>on Nostrand Ave</div>
+  <div><b>NY licensed</b>master barbers</div>
+  <div><b>Kids $25</b>under 12, every day</div>
+</div></section>
+
+<section class="band" id="menu"><div class="wrap">
+  <h2>Prices</h2>
+  <div class="menu" id="mn"></div>
+</div></section>
+
+<section class="band book" id="book"><div class="wrap">
+  <h2>Book your chair</h2>
+  <div class="bk">
+    <div>
+      <div class="step"><h3>1. Service</h3><div class="opts" id="o-svc"></div></div>
+      <div class="step"><h3>2. Barber</h3><div class="opts" id="o-barb"></div></div>
+      <div class="step"><h3>3. Day</h3><div class="opts" id="o-day"></div></div>
+      <div class="step"><h3>4. Time</h3><div class="opts" id="o-time"></div></div>
+    </div>
+    <aside class="ticket" id="tk">
+      <h3>Your booking</h3>
+      <dl><dt>Service</dt><dd id="t-svc">–</dd><dt>Barber</dt><dd id="t-barb">–</dd><dt>When</dt><dd id="t-when">Pick a time</dd></dl>
+      <div class="tot"><span>Total</span><span id="t-pr">$0</span></div>
+      <label for="ph" style="font-size:15px;font-weight:600">Mobile number for a text reminder</label>
+      <input id="ph" type="tel" placeholder="(718) 555-0000" autocomplete="tel">
+      <button class="btn b1" style="width:100%" id="go" disabled>Confirm booking</button>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" id="work" style="padding-bottom:0"><div class="wrap"><h2>Fresh from the chair</h2><p style="max-width:40em;opacity:.8;margin-bottom:22px">Real cuts, every week. Follow along on Instagram for the latest work.</p><div class="gal"><figure class="ph"><img src="img/barber-cut.jpg" alt="Barber shaping a textured crop with clippers" loading="lazy" width="800" height="1000"><figcaption>Textured crop + fade</figcaption></figure><figure class="ph"><img src="img/barber-beard.jpg" alt="Barber lining up a full beard" loading="lazy" width="800" height="1000"><figcaption>Beard sculpt + line-up</figcaption></figure><figure class="ph"><img src="img/barber-shave.jpg" alt="Client relaxing during a straight-razor shave" loading="lazy" width="800" height="1000"><figcaption>Hot towel shave</figcaption></figure><figure class="ph"><img src="img/barber-tools.jpg" alt="Clippers, scissors and pomade on a wooden counter" loading="lazy" width="800" height="1000"><figcaption>Our station, every morning</figcaption></figure></div></div></section>
+
+<section class="band" id="crew"><div class="wrap">
+  <h2>The barbers</h2>
+  <div class="crew" id="cr"></div>
+</div></section>
+
+<section class="band book" id="reviews" style="background:#fff;padding-top:0"><div class="wrap">
+  <h2>What the regulars say</h2>
+  <div class="revs" id="rv"></div>
+</div></section>
+
+<section class="band book" id="visit"><div class="wrap two">
+  <div>
+    <h2>Come by the shop</h2>
+    <p>512 Nostrand Ave, Brooklyn, NY 11216. Two blocks from the Nostrand Ave A/C stop. Street parking on Halsey St.</p>
+    <p>Cards, Apple Pay and cash. Free coffee, the game on, and no rush when you're in the chair.</p>
+    <div class="ctas" style="margin-top:18px"><a class="btn b1" href="#book">Book a cut</a></div>
+  </div>
+  <table><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday – Friday</td><td>10:00 am – 8:00 pm</td></tr><tr><td>Saturday</td><td>9:00 am – 6:00 pm</td></tr><tr><td>Sunday</td><td>10:00 am – 4:00 pm</td></tr></table>
+</div></section>
+
+<footer class="band foot"><div class="wrap">
+  <div><b>Kingsway Barber Co.</b><br>512 Nostrand Ave<br>Brooklyn, NY 11216</div>
+  <div><b>(718) 555-0187</b><br>Tue–Sun, walk-ins welcome</div>
+  <div><b>Follow the cuts</b><br>Instagram · TikTok · Google</div>
+</div><p class="demo wrap">Demo website. Business name, phone, barbers and reviews are sample content. Photos: Unsplash.</p></footer>
+
+<div class="bar"><a class="btn b2" href="tel:+17185550187"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>Call</a><a class="btn b1" href="#book">Book a cut</a></div>
+
+<script>{
+const svcs=[["Classic cut",35,"Scissor or clipper cut, hot towel neck finish.",30],["Skin fade",40,"Bald to blended, lined up sharp.",40],["Cut + beard",55,"Any cut plus beard shape, line-up and hot towel.",50],["Hot towel shave",45,"Straight razor, pre-shave oil, two hot towels.",40],["Beard trim",25,"Shape, line-up and balm.",20],["Kids cut",25,"Under 12. Patient barbers, lollipop included.",25]];
+const barbers=[["Andre","Fades, designs",'#c8102e'],["Luis","Classic + scissor",'#1f3f99'],["Mo","Shaves, beards",'#2b7a3d'],["Any barber","First available",'#555']];
+const bios=[["Andre","Owner. 18 years behind the chair, best skin fade on the avenue.","#c8102e"],["Luis","Scissor work and classic side parts. Speaks English and Spanish.","#1f3f99"],["Mo","Straight-razor shaves and beard sculpting. Calm hands.","#2b7a3d"],["Tasha","Kids' cuts and curly hair. The one parents ask for.","#7a3d9c"]];
+const $=id=>document.getElementById(id);
+$('mn').innerHTML=svcs.map(s=>`<div class="item"><h3>${s[0]}</h3><b>$${s[1]}</b><p>${s[2]} About ${s[3]} min.</p></div>`).join('');
+$('cr').innerHTML=bios.map(b=>`<div class="card"><div class="av" style="background:${b[2]}">${b[0][0]}</div><h3>${b[0]}</h3><p>${b[1]}</p></div>`).join('');
+$('rv').innerHTML=[["Andre has cut my hair for six years. Never had to wait past my slot once.","Marcus T., Bed-Stuy"],["Took my son for his first real haircut. Tasha was so patient with him.","Keisha W., Crown Heights"],["Best hot towel shave in Brooklyn, and they remember how you like it.","Daniel O., Clinton Hill"]].map(r=>`<blockquote class="q"><div class="s">★★★★★</div><p>“${r[0]}”</p><footer>${r[1]}</footer></blockquote>`).join('');
+const st={svc:1,barb:0,day:0,time:null};
+const days=[...Array(6)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d}).filter(d=>d.getDay()!==1).slice(0,5);
+const fmt=d=>d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const times=['10:00','10:40','11:20','12:00','1:20','2:00','3:20','4:40','5:20','6:00'];
+const seed=n=>{let s=n*9301+49297;return()=>(s=s*16807%2147483647)/2147483647};
+function opts(id,list,key){$(id).innerHTML=list.map((t,i)=>`<button type="button" class="opt" data-k="${key}" data-i="${i}" aria-pressed="${st[key]===i}">${t}</button>`).join('')}
+function renderTimes(){const r=seed(st.day*7+st.barb+3);$('o-time').innerHTML=times.map((t,i)=>{const full=r()<.3;return `<button type="button" class="opt${full?' full':''}" data-k="time" data-i="${i}" aria-pressed="${st.time===i}">${t}${i<4?' am':' pm'}</button>`}).join('')}
+opts('o-svc',svcs.map(s=>`${s[0]} · $${s[1]}`),'svc');
+$('o-barb').innerHTML=barbers.map((b,i)=>`<button type="button" class="opt barb" data-k="barb" data-i="${i}" aria-pressed="${i===0}"><span class="av" style="background:${b[2]}">${b[0][0]}</span><span>${b[0]}<br><small style="font-weight:400">${b[1]}</small></span></button>`).join('');
+opts('o-day',days.map((d,i)=>i?fmt(d):'Today'),'day');
+renderTimes();
+function ticket(){const s=svcs[st.svc];$('t-svc').textContent=s[0];$('t-barb').textContent=barbers[st.barb][0];$('t-pr').textContent='$'+s[1];$('t-when').textContent=st.time==null?'Pick a time':(st.day?fmt(days[st.day]):'Today')+', '+times[st.time]+(st.time<4?' am':' pm');$('go').disabled=st.time==null;const t=$('tk');t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash')}
+ticket();
+document.querySelector('.bk').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const k=b.dataset.k;st[k]=+b.dataset.i;b.parentNode.querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed',o===b));if(k==='day'||k==='barb'){st.time=null;renderTimes()}ticket()});
+$('go').addEventListener('click',()=>{const w=$('t-when').textContent,br=barbers[st.barb][0];setTimeout(()=>{$('tk').innerHTML=`<div class="done"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#c8102e"/><path d="M18 33l9 9 19-20" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg><h3 style="margin:10px 0">See you ${w}</h3><p>${svcs[st.svc][0]} with ${br}. In the real site you'd get a text confirmation.</p><p style="font-size:13px;color:#777">Demo: no booking was made.</p></div>`},180)});
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn');if(!b||b.disabled)return;const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),d=document.createElement('span');d.className='rip';d.style.cssText=`width:${s}px;height:${s}px;left:${e.clientX-r.left-s/2}px;top:${e.clientY-r.top-s/2}px`;b.appendChild(d);setTimeout(()=>d.remove(),650)});
+}</script>
