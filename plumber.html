@@ -122,11 +122,30 @@ input:focus,textarea:focus{border-color:var(--blue)}
 .logo{white-space:nowrap}
 .walk b{white-space:nowrap}
 @media(max-width:600px){.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.trust b{font-size:21px;white-space:nowrap}.ctas .btn{flex:1 1 100%}.logo{font-size:18px}}
+.gbp{background:#f4f6fa}
+.gbp-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;justify-content:space-between;margin-bottom:22px}
+.gbp-id{display:flex;align-items:center;gap:14px}
+.gbp-pin{width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.gbp-id b{display:block;font-size:18px}.gbp-id small{color:var(--mute);font-size:15px}
+.stars{color:#f5a623;letter-spacing:1px}
+.open{color:#188038;font-weight:700}
+.posts{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.post{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(15,27,45,.1)}
+.post img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.post.wide{grid-column:1/-1}.post.wide img{aspect-ratio:16/9}
+.post figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.post .meta{font-size:14px;color:var(--mute)}
+.post .meta b{color:var(--ink)}
+.post a{margin-top:auto;align-self:flex-start;font-weight:700;color:var(--blue);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.post a:hover{text-decoration:underline}
+@media(min-width:900px){.post.wide{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.post.wide figcaption{padding:28px;justify-content:center}.post.wide figcaption p{font-size:18px}.post.wide a{margin-top:6px}}
+@media(max-width:800px){.posts{grid-template-columns:1fr}.post img{aspect-ratio:auto}}
 </style>
 
 <header class="band"><div class="wrap">
   <a class="logo" href="#top"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0a5cff"/><path d="M16 6c-4 6-7 9.5-7 13a7 7 0 0014 0c0-3.5-3-7-7-13z" fill="#fff"/><path d="M13 20a3 3 0 003 3" stroke="#0a5cff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Lone Star Flow</a>
-  <nav><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#services">Services</a><a href="#updates">Deals</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#contact">Contact</a></nav>
   <a class="hphone" href="tel:+15125550134">(512) 555-0134</a>
 </div></header>
 
@@ -171,6 +190,16 @@ input:focus,textarea:focus{border-color:var(--blue)}
 
 <section class="band" id="work"><div class="wrap"><h2>Recent jobs around Austin</h2><p style="max-width:40em;opacity:.8;margin-bottom:22px">Every job gets before and after photos, so you see exactly what was done.</p><div class="gal"><figure class="ph"><img src="img/plumb-faucet.jpg" alt="Kitchen faucet running clear after repair" loading="lazy" width="800" height="1000"><figcaption>Kitchen faucet swap, Mueller</figcaption></figure><figure class="ph"><img src="img/plumb-pipes.jpg" alt="Exposed copper and steel pipe manifold" loading="lazy" width="800" height="1000"><figcaption>Main line rework, East Austin</figcaption></figure><figure class="ph"><img src="img/plumb-bath.jpg" alt="Finished modern bathroom with tub" loading="lazy" width="800" height="1000"><figcaption>Bathroom repipe, Hyde Park</figcaption></figure><figure class="ph"><img src="img/plumb-sink.jpg" alt="Chrome bath faucet over a white tub" loading="lazy" width="800" height="1000"><figcaption>Tub valve install, Cedar Park</figcaption></figure></div></div></section>
 
+<section class="band gbp" id="updates"><div class="wrap">
+  <h2>Deals and updates</h2><p style="max-width:40em;opacity:.8;margin-bottom:22px">The same posts you see on our Google Maps profile. Show this page when you call and we honor the price.</p>
+  <div class="gbp-head"><div class="gbp-id"><span class="gbp-pin"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ea4335" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></span><div><b>Lone Star Flow Plumbing</b><small><span class="stars" aria-hidden="true">★★★★★</span> 4.9 (312 reviews) · Plumber in Austin, TX</small></div></div><span class="open">Open 24 hours</span></div>
+  <div class="posts">
+    <figure class="post wide"><img src="img/plumb-gbp-cover.jpg" alt="Fixed right the first time. Licensed Austin plumbers, open 24 hours" loading="lazy" width="1600" height="900"><figcaption><span class="meta"><b>Update</b> · 2 days ago</span><p>Licensed Austin plumbers with upfront prices. Every repair comes with a 1-year workmanship warranty.</p><a href="tel:+15125550134">Call (512) 555-0134</a></figcaption></figure>
+    <figure class="post"><img src="img/plumb-gbp-drain.jpg" alt="Slow drain cleared today, 49 dollar drain cleaning" loading="lazy" width="1000" height="750"><figcaption><span class="meta"><b>Offer</b> · Valid until Dec 31</span><p>$49 drain cleaning for any sink, tub or shower. One flat price.</p><a href="#quote">Get this deal</a></figcaption></figure>
+    <figure class="post"><img src="img/plumb-gbp-ontime.jpg" alt="On time or 50 dollars off" loading="lazy" width="1000" height="750"><figcaption><span class="meta"><b>Update</b> · 1 week ago</span><p>A 2-hour arrival window we keep. Late? $50 comes off your bill automatically.</p><a href="#contact">Book a visit</a></figcaption></figure>
+    <figure class="post"><img src="img/plumb-gbp-emergency.jpg" alt="Water where it shouldn't be? Emergency line open 24/7" loading="lazy" width="1000" height="750"><figcaption><span class="meta"><b>Update</b> · 2 weeks ago</span><p>Burst pipe or leak at night? A real person answers and a plumber is on the way within the hour.</p><a href="tel:+15125550134">Call the emergency line</a></figcaption></figure>
+  </div>
+</div></section>
 <section class="band rev" id="reviews"><div class="wrap">
   <h2>Austin neighbors on Lone Star Flow</h2>
   <div class="grid" id="revs"></div>
